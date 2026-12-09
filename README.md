@@ -1,2 +1,8 @@
-<h2>Portfolio</h2>
-My landing page portfolio
+# Jozavel Matiga - Landing Page
+
+This is my personal landing page project created using HTML, CSS, and JavaScript.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
